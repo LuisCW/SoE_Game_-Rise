@@ -1,0 +1,13 @@
+{
+  "edictos": [
+    {"id": "panCirco", "nombre": "Pan y fiestas", "centro": 2, "descripcion": "Más comida para el pueblo, aunque se recauda menos.", "efectos": [{"tipo": "produccion:comida", "valor": 25}, {"tipo": "produccion:oro", "valor": -10}]},
+    {"id": "tributo", "nombre": "Tributo de las provincias", "centro": 2, "descripcion": "Las provincias pagan más oro y guardan menos grano.", "efectos": [{"tipo": "produccion:oro", "valor": 25}, {"tipo": "produccion:comida", "valor": -10}]},
+    {"id": "leva", "nombre": "Leva general", "centro": 2, "descripcion": "Todo el que puede, a los cuarteles. Faltan brazos en los bosques.", "efectos": [{"tipo": "entrenamiento", "valor": 40}, {"tipo": "produccion:madera", "valor": -10}]},
+    {"id": "murallas", "nombre": "Ley de murallas", "centro": 3, "descripcion": "Prioridad a la defensa: se ataca con menos ganas.", "efectos": [{"tipo": "vida:muro", "valor": 25}, {"tipo": "vida:defensa", "valor": 10}, {"tipo": "botin", "valor": -10}]},
+    {"id": "saqueo", "nombre": "Derecho de saqueo", "centro": 3, "descripcion": "Los soldados se quedan parte de lo que toman.", "efectos": [{"tipo": "botin", "valor": 20}, {"tipo": "vida:muro", "valor": -10}]},
+    {"id": "obras", "nombre": "Obras públicas", "centro": 4, "descripcion": "Canteras y aserraderos del Estado.", "efectos": [{"tipo": "produccion:madera", "valor": 20}, {"tipo": "produccion:marmol", "valor": 20}, {"tipo": "produccion:oro", "valor": -10}]},
+    {"id": "comercio", "nombre": "Libertad de comercio", "centro": 4, "descripcion": "Los barcos extranjeros entran sin pagar.", "efectos": [{"tipo": "produccionPuerto", "valor": 30}, {"tipo": "produccion:comida", "valor": -5}]},
+    {"id": "heroes", "nombre": "Culto a los héroes", "centro": 5, "descripcion": "Estatuas, cantos y recompensas para los héroes.", "efectos": [{"tipo": "dano:heroe", "valor": 15}, {"tipo": "heroe", "valor": 50}]},
+    {"id": "bestias", "nombre": "Pacto con las bestias", "centro": 5, "descripcion": "Las criaturas luchan con más fiereza; las tropas tardan más.", "efectos": [{"tipo": "dano:criatura", "valor": 15}, {"tipo": "dano:bestiaMarina", "valor": 15}, {"tipo": "entrenamiento", "valor": -10}]}
+  ]
+}

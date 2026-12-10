@@ -1,0 +1,1166 @@
+{
+  "civilizaciones": [
+    {
+      "id": "imperio",
+      "nombre": "El Imperio",
+      "ciudad": "Varenna",
+      "titulo": "La Ciudad del Sol",
+      "estilo": "imperial",
+      "lema": "Del orden nace la eternidad",
+      "descripcion": "Mármol blanco, columnas y tejados dorados. Calles rectas, la Vía Imperial y legiones de coraza negra con detalles de oro. Una ciudad ordenada que resiste por disciplina.",
+      "bonificacion": {
+        "texto": "Disciplina de la legión: las murallas tienen +25 % de vida.",
+        "modificadores": [
+          {
+            "tipo": "vida:muro",
+            "valor": 25
+          }
+        ]
+      },
+      "colorSuelo": "#7f8f4c",
+      "colorSuelo2": "#a59c62",
+      "colorCamino": "#d8d0bc",
+      "colorPiedra": "#ece7dc",
+      "colorPiedra2": "#cdc5b4",
+      "colorTecho": "#b8862e",
+      "colorMadera": "#5b3e24",
+      "colorAcento": "#d4a72c",
+      "colorEstandarte": "#151515",
+      "colorTropa": "#1b1b1b",
+      "colorTropa2": "#d4a72c",
+      "colorPiel": "#d9b48f",
+      "decoracion": "cipres",
+      "lugares": [
+        "Ravenza",
+        "Ostenza",
+        "Kyrenne",
+        "Haldrith",
+        "Nerea",
+        "Thaleia",
+        "Durenne",
+        "Brisca",
+        "Tibera"
+      ],
+      "senores": [
+        "Casa Valen",
+        "Casa Varek",
+        "Casa Corven",
+        "Casa Renzo",
+        "Casa Brandi",
+        "Casa Solari",
+        "Casa Draven",
+        "Casa Aster"
+      ],
+      "nombres": [
+        {
+          "tipo": "centro",
+          "nombre": "Palacio Imperial",
+          "descripcion": "Corazón de la ciudad. Su nivel marca hasta dónde puede crecer todo lo demás."
+        },
+        {
+          "tipo": "mina",
+          "nombre": "Ceca imperial",
+          "descripcion": "Acuña denarios de oro sin descanso."
+        },
+        {
+          "tipo": "granja",
+          "nombre": "Villa agrícola",
+          "descripcion": "Trigo de Seravia para alimentar a las legiones."
+        },
+        {
+          "tipo": "almacenOro",
+          "nombre": "Tesoro del Foro",
+          "descripcion": "Guarda el oro de la ciudad."
+        },
+        {
+          "tipo": "almacenGrano",
+          "nombre": "Horreum",
+          "descripcion": "Gran granero de piedra."
+        },
+        {
+          "tipo": "cuartel",
+          "nombre": "Castra",
+          "descripcion": "Campamento de instrucción de la legión. Subirlo de nivel desbloquea nuevas tropas."
+        },
+        {
+          "tipo": "campamento",
+          "nombre": "Campo de la legión",
+          "descripcion": "Donde acampan las cohortes listas para marchar."
+        },
+        {
+          "tipo": "constructor",
+          "nombre": "Taller de arquitectos",
+          "descripcion": "Cada taller da un constructor más."
+        },
+        {
+          "tipo": "torre",
+          "nombre": "Torre de vigía",
+          "descripcion": "Sagitarios auxiliares disparan desde lo alto."
+        },
+        {
+          "tipo": "catapulta",
+          "nombre": "Batería de onagros",
+          "descripcion": "Lanza piedras que aplastan grupos de enemigos. No alcanza de cerca."
+        },
+        {
+          "tipo": "muro",
+          "nombre": "Muralla de mármol",
+          "descripcion": "Frena a los atacantes."
+        },
+        {
+          "tipo": "aserradero",
+          "nombre": "Serrería de la legión"
+        },
+        {
+          "tipo": "cantera",
+          "nombre": "Cantera de mármol de Varenna"
+        },
+        {
+          "tipo": "almacen",
+          "nombre": "Almacén de obras"
+        },
+        {
+          "tipo": "guarida",
+          "nombre": "Vivarium de bestias"
+        },
+        {
+          "tipo": "biblioteca",
+          "nombre": "Archivo imperial"
+        },
+        {
+          "tipo": "capitania",
+          "nombre": "Prefectura de la flota"
+        },
+        {
+          "tipo": "astillero",
+          "nombre": "Navalia"
+        },
+        {
+          "tipo": "laboratorio",
+          "nombre": "Fábrica de la legión"
+        },
+        {
+          "tipo": "tallerNaval",
+          "nombre": "Arsenal de la flota"
+        },
+        {
+          "tipo": "alquimia",
+          "nombre": "Officina del alquimista"
+        }
+      ],
+      "especial": {
+        "tipo": "especial",
+        "nombre": "Torre de escorpiones",
+        "tamano": 4,
+        "categoria": "defensa",
+        "desbloqueaCentro": 3,
+        "maximos": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "descripcion": "Escorpiones de la legión: virotes de largo alcance que atraviesan corazas. Un objetivo cada vez, pero letal.",
+        "alcance": 11,
+        "alcanceMin": 0,
+        "cadencia": 2.2,
+        "salpicadura": 0,
+        "ralentiza": 0,
+        "acumula": 0,
+        "proyectil": "virote",
+        "niveles": [
+          {
+            "centro": 3,
+            "coste": {
+              "oro": 1700,
+              "madera": 725,
+              "marmol": 600
+            },
+            "tiempo": 60,
+            "vida": 1900,
+            "dano": 200
+          },
+          {
+            "centro": 4,
+            "coste": {
+              "oro": 3500,
+              "madera": 1500,
+              "marmol": 1300
+            },
+            "tiempo": 96,
+            "vida": 2200,
+            "dano": 275
+          },
+          {
+            "centro": 5,
+            "coste": {
+              "oro": 6500,
+              "madera": 2800,
+              "marmol": 4000
+            },
+            "tiempo": 154,
+            "vida": 2500,
+            "dano": 350
+          },
+          {
+            "centro": 6,
+            "coste": {
+              "oro": 13500,
+              "madera": 5800,
+              "marmol": 8300
+            },
+            "tiempo": 246,
+            "vida": 2900,
+            "dano": 450
+          },
+          {
+            "centro": 7,
+            "coste": {
+              "oro": 28500,
+              "madera": 12500,
+              "marmol": 17500
+            },
+            "tiempo": 393,
+            "vida": 3400,
+            "dano": 575
+          }
+        ],
+        "base": "ciudad"
+      },
+      "puerto": "Nerea",
+      "consejo": "Senado",
+      "colorVela": "#7a1d1d",
+      "puertos": [
+        "Nerea",
+        "Ostenza",
+        "Thaleia",
+        "Brisca",
+        "Haldrith"
+      ]
+    },
+    {
+      "id": "avalorn",
+      "nombre": "Avalorn",
+      "ciudad": "Caerwyn",
+      "titulo": "La isla de la niebla",
+      "estilo": "celta",
+      "lema": "El Círculo de los Nueve nos guarda",
+      "descripcion": "Piedra gris, torres redondas y techos de paja bajo la lluvia. Clanes, druidas y arqueros largos. Sus defensas ven lejos entre la niebla.",
+      "bonificacion": {
+        "texto": "Ojos de la niebla: las defensas tienen +15 % de alcance.",
+        "modificadores": [
+          {
+            "tipo": "alcance",
+            "valor": 15
+          }
+        ]
+      },
+      "colorSuelo": "#4f7a3a",
+      "colorSuelo2": "#6b8f4f",
+      "colorCamino": "#8a7f6a",
+      "colorPiedra": "#8e9294",
+      "colorPiedra2": "#6f7476",
+      "colorTecho": "#b89a55",
+      "colorMadera": "#4a3420",
+      "colorAcento": "#2e6b46",
+      "colorEstandarte": "#1f4f8a",
+      "colorTropa": "#2f5d3a",
+      "colorTropa2": "#a33b2a",
+      "colorPiel": "#e8c4a6",
+      "decoracion": "roble",
+      "lugares": [
+        "Dun Aros",
+        "Westford",
+        "Eastwatch",
+        "Southmoor",
+        "Red Hills",
+        "Raven Hill",
+        "Llanuras de Tern",
+        "Costa del Cuervo"
+      ],
+      "senores": [
+        "Clan Redoak",
+        "Clan Doran",
+        "Clan Wynn",
+        "Clan Garrow",
+        "Clan Blackthorn",
+        "Clan Stormhart",
+        "Clan Ironstag",
+        "Clan Whitehart"
+      ],
+      "nombres": [
+        {
+          "tipo": "centro",
+          "nombre": "Salón del Rey",
+          "descripcion": "Gran salón de piedra de la Casa Caerwyn."
+        },
+        {
+          "tipo": "mina",
+          "nombre": "Mina de las colinas",
+          "descripcion": "Oro y hierro arrancados a las Tierras Altas."
+        },
+        {
+          "tipo": "granja",
+          "nombre": "Granja del clan",
+          "descripcion": "Campos de cebada, ovejas y lana."
+        },
+        {
+          "tipo": "almacenOro",
+          "nombre": "Cámara del tesoro",
+          "descripcion": "Guarda el oro del clan."
+        },
+        {
+          "tipo": "almacenGrano",
+          "nombre": "Granero",
+          "descripcion": "Granero de piedra con techo de paja."
+        },
+        {
+          "tipo": "cuartel",
+          "nombre": "Campo de armas",
+          "descripcion": "Donde los clanes se entrenan. Subirlo de nivel desbloquea nuevas tropas."
+        },
+        {
+          "tipo": "campamento",
+          "nombre": "Reunión de los clanes",
+          "descripcion": "Hogueras donde esperan los guerreros."
+        },
+        {
+          "tipo": "constructor",
+          "nombre": "Cabaña de canteros",
+          "descripcion": "Cada cabaña da un constructor más."
+        },
+        {
+          "tipo": "torre",
+          "nombre": "Torre de arqueros largos",
+          "descripcion": "Torre redonda con arqueros de arco largo."
+        },
+        {
+          "tipo": "catapulta",
+          "nombre": "Mangonel",
+          "descripcion": "Lanza piedras contra grupos de enemigos. No alcanza de cerca."
+        },
+        {
+          "tipo": "muro",
+          "nombre": "Muro de piedra seca",
+          "descripcion": "Frena a los atacantes."
+        },
+        {
+          "tipo": "aserradero",
+          "nombre": "Aserradero del bosque"
+        },
+        {
+          "tipo": "cantera",
+          "nombre": "Cantera de las colinas"
+        },
+        {
+          "tipo": "guarida",
+          "nombre": "Bosque sagrado"
+        },
+        {
+          "tipo": "biblioteca",
+          "nombre": "Casa de los bardos"
+        },
+        {
+          "tipo": "capitania",
+          "nombre": "Casa del puerto"
+        },
+        {
+          "tipo": "laboratorio",
+          "nombre": "Forja del Círculo"
+        },
+        {
+          "tipo": "tallerNaval",
+          "nombre": "Taller de los calafates"
+        },
+        {
+          "tipo": "alquimia",
+          "nombre": "Caldero de los druidas"
+        }
+      ],
+      "especial": {
+        "tipo": "especial",
+        "nombre": "Círculo de los Nueve",
+        "tamano": 4,
+        "categoria": "defensa",
+        "desbloqueaCentro": 3,
+        "maximos": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "descripcion": "Un círculo de piedras druídico. Golpea a todos los enemigos cercanos a la vez y los frena.",
+        "alcance": 6,
+        "alcanceMin": 0,
+        "cadencia": 1.2,
+        "salpicadura": 6,
+        "ralentiza": 0.4,
+        "acumula": 0,
+        "proyectil": "pulso",
+        "niveles": [
+          {
+            "centro": 3,
+            "coste": {
+              "oro": 1700,
+              "madera": 725,
+              "marmol": 600
+            },
+            "tiempo": 60,
+            "vida": 2000,
+            "dano": 40
+          },
+          {
+            "centro": 4,
+            "coste": {
+              "oro": 3500,
+              "madera": 1500,
+              "marmol": 1300
+            },
+            "tiempo": 96,
+            "vida": 2300,
+            "dano": 55
+          },
+          {
+            "centro": 5,
+            "coste": {
+              "oro": 6500,
+              "madera": 2800,
+              "marmol": 4000
+            },
+            "tiempo": 154,
+            "vida": 2700,
+            "dano": 70
+          },
+          {
+            "centro": 6,
+            "coste": {
+              "oro": 13500,
+              "madera": 5800,
+              "marmol": 8300
+            },
+            "tiempo": 246,
+            "vida": 3100,
+            "dano": 90
+          },
+          {
+            "centro": 7,
+            "coste": {
+              "oro": 28500,
+              "madera": 12500,
+              "marmol": 17500
+            },
+            "tiempo": 393,
+            "vida": 3700,
+            "dano": 125
+          }
+        ],
+        "base": "ciudad"
+      },
+      "puerto": "Puerto de Caerwyn",
+      "consejo": "Consejo de clanes",
+      "colorVela": "#e3ddc8",
+      "puertos": [
+        "Costa del Cuervo",
+        "Westford",
+        "Southmoor",
+        "Eastwatch"
+      ]
+    },
+    {
+      "id": "nordmark",
+      "nombre": "Nordmark",
+      "ciudad": "La ciudad de los Kjellar",
+      "titulo": "Casas largas de Stormulf",
+      "estilo": "nordico",
+      "lema": "La palabra de un jarl vale lo que su barco",
+      "descripcion": "Una gran aldea de casas largas de troncos y techos de turba, rodeada de una empalizada de estacas. Wulfen y trolls de bosque. Sus guerreros se preparan rápido.",
+      "bonificacion": {
+        "texto": "Pacto de sangre: las tropas se entrenan un 30 % más rápido.",
+        "modificadores": [
+          {
+            "tipo": "entrenamiento",
+            "valor": 30
+          }
+        ]
+      },
+      "colorSuelo": "#4d6140",
+      "colorSuelo2": "#76836a",
+      "colorCamino": "#6b5a44",
+      "colorPiedra": "#6d6a64",
+      "colorPiedra2": "#55524c",
+      "colorTecho": "#5e7a3a",
+      "colorMadera": "#6e4a2a",
+      "colorAcento": "#8c2b22",
+      "colorEstandarte": "#7a1f1a",
+      "colorTropa": "#6b5238",
+      "colorTropa2": "#9a2a20",
+      "colorPiel": "#efd2b8",
+      "decoracion": "pino",
+      "lugares": [
+        "Helgard",
+        "Eisenwald",
+        "Rothen",
+        "Donmark",
+        "Kronfeld",
+        "Grunwald",
+        "Varnholm",
+        "Skjold",
+        "Ravenfjord",
+        "Frostgard"
+      ],
+      "senores": [
+        "Clan Eisenwald",
+        "Clan Isenhall",
+        "Clan Alfmark",
+        "Clan Hagrun",
+        "Clan Fenmark",
+        "Clan Wolfskar",
+        "Clan Skall"
+      ],
+      "nombres": [
+        {
+          "tipo": "centro",
+          "nombre": "Gran salón del Consejo",
+          "descripcion": "La casa larga más grande, sobre la loma. Aquí se reúne el Consejo de los Clanes."
+        },
+        {
+          "tipo": "mina",
+          "nombre": "Mina de Eisenwald",
+          "descripcion": "Hierro, ámbar y oro del bosque de hierro."
+        },
+        {
+          "tipo": "granja",
+          "nombre": "Prado de rebaños",
+          "descripcion": "Ganado y caza para el invierno."
+        },
+        {
+          "tipo": "almacenOro",
+          "nombre": "Arca del jarl",
+          "descripcion": "Guarda el oro y el ámbar."
+        },
+        {
+          "tipo": "almacenGrano",
+          "nombre": "Despensa de turba",
+          "descripcion": "Carne curada y grano."
+        },
+        {
+          "tipo": "cuartel",
+          "nombre": "Círculo de lucha",
+          "descripcion": "Donde se prueban los guerreros. Subirlo de nivel desbloquea nuevas tropas."
+        },
+        {
+          "tipo": "campamento",
+          "nombre": "Hogueras de la hueste",
+          "descripcion": "La hueste espera junto al fuego."
+        },
+        {
+          "tipo": "constructor",
+          "nombre": "Cabaña de carpinteros",
+          "descripcion": "Cada cabaña da un constructor más."
+        },
+        {
+          "tipo": "torre",
+          "nombre": "Torre de jabalinas",
+          "descripcion": "Torre de troncos con lanzadores."
+        },
+        {
+          "tipo": "catapulta",
+          "nombre": "Lanzarrocas",
+          "descripcion": "Arroja rocas contra grupos de enemigos. No alcanza de cerca."
+        },
+        {
+          "tipo": "muro",
+          "nombre": "Empalizada",
+          "descripcion": "Estacas afiladas que frenan a los atacantes."
+        },
+        {
+          "tipo": "aserradero",
+          "nombre": "Leñeros de Eisenwald"
+        },
+        {
+          "tipo": "cantera",
+          "nombre": "Cantera del fiordo"
+        },
+        {
+          "tipo": "guarida",
+          "nombre": "Cubil de las bestias"
+        },
+        {
+          "tipo": "biblioteca",
+          "nombre": "Salón de las sagas"
+        },
+        {
+          "tipo": "capitania",
+          "nombre": "Salón de los drakkar"
+        },
+        {
+          "tipo": "astillero",
+          "nombre": "Varadero de drakkar"
+        },
+        {
+          "tipo": "laboratorio",
+          "nombre": "Forja del clan"
+        },
+        {
+          "tipo": "tallerNaval",
+          "nombre": "Cobertizo de los remeros"
+        },
+        {
+          "tipo": "alquimia",
+          "nombre": "Choza de la vidente"
+        }
+      ],
+      "especial": {
+        "tipo": "especial",
+        "nombre": "Atalaya de los cuervos",
+        "tamano": 4,
+        "categoria": "defensa",
+        "desbloqueaCentro": 3,
+        "maximos": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "descripcion": "Una bandada de cuervos que cae sin pausa sobre el enemigo más cercano. Golpes débiles pero muy rápidos.",
+        "alcance": 7.5,
+        "alcanceMin": 0,
+        "cadencia": 0.3,
+        "salpicadura": 0,
+        "ralentiza": 0,
+        "acumula": 0,
+        "proyectil": "cuervo",
+        "niveles": [
+          {
+            "centro": 3,
+            "coste": {
+              "oro": 1700,
+              "madera": 725,
+              "marmol": 600
+            },
+            "tiempo": 60,
+            "vida": 1800,
+            "dano": 25
+          },
+          {
+            "centro": 4,
+            "coste": {
+              "oro": 3500,
+              "madera": 1500,
+              "marmol": 1300
+            },
+            "tiempo": 96,
+            "vida": 2100,
+            "dano": 35
+          },
+          {
+            "centro": 5,
+            "coste": {
+              "oro": 6500,
+              "madera": 2800,
+              "marmol": 4000
+            },
+            "tiempo": 154,
+            "vida": 2400,
+            "dano": 45
+          },
+          {
+            "centro": 6,
+            "coste": {
+              "oro": 13500,
+              "madera": 5800,
+              "marmol": 8300
+            },
+            "tiempo": 246,
+            "vida": 2800,
+            "dano": 55
+          },
+          {
+            "centro": 7,
+            "coste": {
+              "oro": 28500,
+              "madera": 12500,
+              "marmol": 17500
+            },
+            "tiempo": 393,
+            "vida": 3300,
+            "dano": 70
+          }
+        ],
+        "base": "ciudad"
+      },
+      "puerto": "Puerto de Stormulf",
+      "consejo": "Concilio de las Dos Orillas",
+      "colorVela": "#a8342c",
+      "puertos": [
+        "Ravenfjord",
+        "Frostgard",
+        "Skjold",
+        "Varnholm"
+      ]
+    },
+    {
+      "id": "zahar",
+      "nombre": "Zahar",
+      "ciudad": "Shadraz",
+      "titulo": "La corte del rey de reyes",
+      "estilo": "persa",
+      "lema": "Las tierras que Zahar ha de recuperar",
+      "descripcion": "Cúpulas turquesa, ladrillo rojizo y campanas de bronce de los templos de Azhar sobre llanuras rojizas. Inmortales, catafractos y magos del fuego. La corte más rica de oriente.",
+      "bonificacion": {
+        "texto": "Riqueza de la corte: el oro se produce un 25 % más rápido.",
+        "modificadores": [
+          {
+            "tipo": "produccion:oro",
+            "valor": 25
+          }
+        ]
+      },
+      "colorSuelo": "#a9764a",
+      "colorSuelo2": "#c49a62",
+      "colorCamino": "#d9c08e",
+      "colorPiedra": "#c98a5a",
+      "colorPiedra2": "#a86e46",
+      "colorTecho": "#2a9a9a",
+      "colorMadera": "#5a3a22",
+      "colorAcento": "#e0b23a",
+      "colorEstandarte": "#6a1f5a",
+      "colorTropa": "#6a1f5a",
+      "colorTropa2": "#e0b23a",
+      "colorPiel": "#c9966b",
+      "decoracion": "cipres",
+      "lugares": [
+        "Shadraz",
+        "Colinas de Taruk",
+        "Kerasos",
+        "Mirzahal",
+        "Al-Qareth",
+        "Llanuras rojas",
+        "Puerta del Este"
+      ],
+      "senores": [
+        "Darius",
+        "Farid",
+        "Bahman",
+        "Mehran",
+        "Parsa",
+        "Kian"
+      ],
+      "nombres": [
+        {
+          "tipo": "centro",
+          "nombre": "Palacio del rey de reyes",
+          "descripcion": "Cúpulas de oro y la corte de Shadraz."
+        },
+        {
+          "tipo": "mina",
+          "nombre": "Mina real",
+          "descripcion": "Oro para la corte."
+        },
+        {
+          "tipo": "granja",
+          "nombre": "Jardín de regadío",
+          "descripcion": "Canales y huertos en la llanura roja."
+        },
+        {
+          "tipo": "almacenOro",
+          "nombre": "Tesoro real",
+          "descripcion": "Guarda el oro del rey."
+        },
+        {
+          "tipo": "almacenGrano",
+          "nombre": "Silo de adobe",
+          "descripcion": "Grano para el gran ejército."
+        },
+        {
+          "tipo": "cuartel",
+          "nombre": "Patio de los Inmortales",
+          "descripcion": "Escuela de la élite. Subirlo de nivel desbloquea nuevas tropas."
+        },
+        {
+          "tipo": "campamento",
+          "nombre": "Campamento de tiendas",
+          "descripcion": "Tiendas de seda para la hueste."
+        },
+        {
+          "tipo": "constructor",
+          "nombre": "Casa de alarifes",
+          "descripcion": "Cada casa da un constructor más."
+        },
+        {
+          "tipo": "torre",
+          "nombre": "Minarete de arqueros",
+          "descripcion": "Arqueros en lo alto de una torre esbelta."
+        },
+        {
+          "tipo": "catapulta",
+          "nombre": "Trabuco de asedio",
+          "descripcion": "Lanza piedras contra grupos de enemigos. No alcanza de cerca."
+        },
+        {
+          "tipo": "muro",
+          "nombre": "Muralla de adobe",
+          "descripcion": "Frena a los atacantes."
+        },
+        {
+          "tipo": "aserradero",
+          "nombre": "Aserradero real"
+        },
+        {
+          "tipo": "cantera",
+          "nombre": "Cantera real"
+        },
+        {
+          "tipo": "guarida",
+          "nombre": "Casa de las fieras"
+        },
+        {
+          "tipo": "biblioteca",
+          "nombre": "Biblioteca de Shadraz"
+        },
+        {
+          "tipo": "capitania",
+          "nombre": "Almirantazgo"
+        },
+        {
+          "tipo": "laboratorio",
+          "nombre": "Arsenal de la corte"
+        },
+        {
+          "tipo": "tallerNaval",
+          "nombre": "Arsenal de las galeras"
+        },
+        {
+          "tipo": "alquimia",
+          "nombre": "Torre de los magos"
+        }
+      ],
+      "especial": {
+        "tipo": "especial",
+        "nombre": "Torre del fuego de Azhar",
+        "tamano": 4,
+        "categoria": "defensa",
+        "desbloqueaCentro": 3,
+        "maximos": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "descripcion": "Los sacerdotes de Azhar lanzan bolas de fuego que abrasan a todos los que están juntos.",
+        "alcance": 7.5,
+        "alcanceMin": 0,
+        "cadencia": 1.6,
+        "salpicadura": 2.0,
+        "ralentiza": 0,
+        "acumula": 0,
+        "proyectil": "fuego",
+        "niveles": [
+          {
+            "centro": 3,
+            "coste": {
+              "oro": 1700,
+              "madera": 725,
+              "marmol": 600
+            },
+            "tiempo": 60,
+            "vida": 1700,
+            "dano": 90
+          },
+          {
+            "centro": 4,
+            "coste": {
+              "oro": 3500,
+              "madera": 1500,
+              "marmol": 1300
+            },
+            "tiempo": 96,
+            "vida": 2000,
+            "dano": 125
+          },
+          {
+            "centro": 5,
+            "coste": {
+              "oro": 6500,
+              "madera": 2800,
+              "marmol": 4000
+            },
+            "tiempo": 154,
+            "vida": 2300,
+            "dano": 150
+          },
+          {
+            "centro": 6,
+            "coste": {
+              "oro": 13500,
+              "madera": 5800,
+              "marmol": 8300
+            },
+            "tiempo": 246,
+            "vida": 2700,
+            "dano": 200
+          },
+          {
+            "centro": 7,
+            "coste": {
+              "oro": 28500,
+              "madera": 12500,
+              "marmol": 17500
+            },
+            "tiempo": 393,
+            "vida": 3100,
+            "dano": 250
+          }
+        ],
+        "base": "ciudad"
+      },
+      "puerto": "Puerto de Shadraz",
+      "consejo": "Corte del rey de reyes",
+      "colorVela": "#2f8f8a",
+      "puertos": [
+        "Al-Qareth",
+        "Kerasos",
+        "Mirzahal",
+        "Puerta del Este"
+      ]
+    },
+    {
+      "id": "nekhar",
+      "nombre": "Nekhar",
+      "ciudad": "Saphiris",
+      "titulo": "La tierra del gran río",
+      "estilo": "nilotico",
+      "lema": "El Hapet da y el Hapet quita",
+      "descripcion": "Templos de arenisca, pirámides y obeliscos junto al río Hapet. Tropas del río, arqueros del desierto, gladiadores de Kushar y sacerdotes de Saphiris. El río hace fértiles sus campos.",
+      "bonificacion": {
+        "texto": "Crecida del Hapet: la comida se produce un 30 % más rápido.",
+        "modificadores": [
+          {
+            "tipo": "produccion:comida",
+            "valor": 30
+          }
+        ]
+      },
+      "colorSuelo": "#c9ab6e",
+      "colorSuelo2": "#9aa05a",
+      "colorCamino": "#e3cf9e",
+      "colorPiedra": "#e0c48c",
+      "colorPiedra2": "#c4a46c",
+      "colorTecho": "#2b4fa0",
+      "colorMadera": "#6a4a2a",
+      "colorAcento": "#e2b33a",
+      "colorEstandarte": "#2b4fa0",
+      "colorTropa": "#f0ead8",
+      "colorTropa2": "#2b4fa0",
+      "colorPiel": "#a8754d",
+      "decoracion": "palmera",
+      "lugares": [
+        "Saphiris",
+        "Menkhet",
+        "Tahenu",
+        "Wadjesh",
+        "Axara",
+        "Orillas del Hapet"
+      ],
+      "senores": [
+        "Casa Kareth",
+        "Casa Sar",
+        "Casa Dast",
+        "Casa Namar",
+        "Casa Kesh"
+      ],
+      "nombres": [
+        {
+          "tipo": "centro",
+          "nombre": "Gran templo de Saphiris",
+          "descripcion": "Templo y palacio a orillas del Hapet."
+        },
+        {
+          "tipo": "mina",
+          "nombre": "Cantera de oro",
+          "descripcion": "Oro de las canteras del alto río."
+        },
+        {
+          "tipo": "granja",
+          "nombre": "Campos del Hapet",
+          "descripcion": "La crecida del río hace fértil la tierra."
+        },
+        {
+          "tipo": "almacenOro",
+          "nombre": "Tesoro del templo",
+          "descripcion": "Guarda el oro de los nomos."
+        },
+        {
+          "tipo": "almacenGrano",
+          "nombre": "Granero real",
+          "descripcion": "Silos de adobe para el año de sequía."
+        },
+        {
+          "tipo": "cuartel",
+          "nombre": "Cuartel de la guardia del río",
+          "descripcion": "Entrena a las tropas del río. Subirlo de nivel desbloquea nuevas tropas."
+        },
+        {
+          "tipo": "campamento",
+          "nombre": "Campamento del río",
+          "descripcion": "Tropas listas para embarcar."
+        },
+        {
+          "tipo": "constructor",
+          "nombre": "Taller de canteros",
+          "descripcion": "Cada taller da un constructor más."
+        },
+        {
+          "tipo": "torre",
+          "nombre": "Torre del desierto",
+          "descripcion": "Arqueros del desierto en una torre de arenisca."
+        },
+        {
+          "tipo": "catapulta",
+          "nombre": "Catapulta de arenisca",
+          "descripcion": "Lanza piedras contra grupos de enemigos. No alcanza de cerca."
+        },
+        {
+          "tipo": "muro",
+          "nombre": "Muro de arenisca",
+          "descripcion": "Frena a los atacantes."
+        },
+        {
+          "tipo": "aserradero",
+          "nombre": "Taller de la madera"
+        },
+        {
+          "tipo": "cantera",
+          "nombre": "Cantera de Saphiris"
+        },
+        {
+          "tipo": "guarida",
+          "nombre": "Recinto de los guardianes"
+        },
+        {
+          "tipo": "biblioteca",
+          "nombre": "Casa de la Vida"
+        },
+        {
+          "tipo": "capitania",
+          "nombre": "Casa de los barcos del río"
+        },
+        {
+          "tipo": "laboratorio",
+          "nombre": "Talleres del templo"
+        },
+        {
+          "tipo": "tallerNaval",
+          "nombre": "Talleres del río"
+        },
+        {
+          "tipo": "alquimia",
+          "nombre": "Casa de los ungüentos"
+        }
+      ],
+      "especial": {
+        "tipo": "especial",
+        "nombre": "Obelisco del Sol",
+        "tamano": 4,
+        "categoria": "defensa",
+        "desbloqueaCentro": 3,
+        "maximos": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "descripcion": "Un rayo de sol concentrado. Cuanto más tiempo apunta al mismo enemigo, más daño hace.",
+        "alcance": 9,
+        "alcanceMin": 0,
+        "cadencia": 0.5,
+        "salpicadura": 0,
+        "ralentiza": 0,
+        "acumula": 0.25,
+        "proyectil": "rayo",
+        "niveles": [
+          {
+            "centro": 3,
+            "coste": {
+              "oro": 1700,
+              "madera": 725,
+              "marmol": 600
+            },
+            "tiempo": 60,
+            "vida": 1900,
+            "dano": 25
+          },
+          {
+            "centro": 4,
+            "coste": {
+              "oro": 3500,
+              "madera": 1500,
+              "marmol": 1300
+            },
+            "tiempo": 96,
+            "vida": 2200,
+            "dano": 35
+          },
+          {
+            "centro": 5,
+            "coste": {
+              "oro": 6500,
+              "madera": 2800,
+              "marmol": 4000
+            },
+            "tiempo": 154,
+            "vida": 2500,
+            "dano": 45
+          },
+          {
+            "centro": 6,
+            "coste": {
+              "oro": 13500,
+              "madera": 5800,
+              "marmol": 8300
+            },
+            "tiempo": 246,
+            "vida": 2900,
+            "dano": 55
+          },
+          {
+            "centro": 7,
+            "coste": {
+              "oro": 28500,
+              "madera": 12500,
+              "marmol": 17500
+            },
+            "tiempo": 393,
+            "vida": 3400,
+            "dano": 70
+          }
+        ],
+        "base": "ciudad"
+      },
+      "puerto": "Muelles del Hapet",
+      "consejo": "Consejo del Templo",
+      "colorVela": "#e9dcb5",
+      "puertos": [
+        "Orillas del Hapet",
+        "Menkhet",
+        "Wadjesh",
+        "Tahenu"
+      ]
+    }
+  ]
+}

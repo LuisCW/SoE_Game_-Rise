@@ -1,0 +1,19 @@
+{
+  "name": "soe-dominios-servidor",
+  "version": "1.0.0",
+  "description": "Cuentas y partidas en la nube de «Dominios de Asterra» (MongoDB Atlas + Vercel)",
+  "private": true,
+  "type": "module",
+  "main": "app.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node servidor.js",
+    "prueba": "node prueba.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.18.0"
+  }
+}

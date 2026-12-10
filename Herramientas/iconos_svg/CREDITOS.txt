@@ -1,0 +1,11 @@
+Iconos de game-icons.net (https://game-icons.net), licencia Creative Commons Attribution 3.0 (CC BY 3.0):
+https://creativecommons.org/licenses/by/3.0/
+
+Autores de los que se usan en Dominios de Asterra:
+- Lorc (https://lorcblog.blogspot.com): crossed-swords, broadsword, claw-hammer, scroll-unfurled, cog, swap-bag,
+  round-bottom-flask, galleon, anchor, crown, anvil, quill-ink, padlock, hourglass, archery-target, focused-lightning,
+  barbed-arrow, boots, meat, stone-block, cut-diamond.
+- Delapouite (https://delapouite.com): roman-shield, trophy-cup, spell-book, musical-notes, castle, centurion-helmet,
+  two-coins, wood-pile.
+
+Cambios: Herramientas/iconos_3d.py les da relieve, color de metal o esmalte, contorno y sombra.

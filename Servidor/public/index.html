@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominios de Asterra · Cuenta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --oro: #f9cc5c; --crema: #f5ebd6; --fondo: #140d08; --panel: #2a1a10; --borde: #6b4a24; --rojo: #e2725b; --verde: #8bd17c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; color: var(--crema); font: 17px/1.5 "Alegreya Sans", system-ui, sans-serif;
+         background: radial-gradient(ellipse at 50% 0%, #4a2e17 0%, var(--fondo) 65%) fixed; display: grid; place-items: center; padding: 24px; }
+  main { width: min(440px, 100%); }
+  h1 { font: 700 34px/1.1 Cinzel, serif; color: var(--oro); text-align: center; margin: 0; letter-spacing: .04em; text-shadow: 0 2px 8px #000; }
+  h2 { font: 600 16px Cinzel, serif; text-align: center; margin: 6px 0 26px; color: var(--crema); opacity: .85; letter-spacing: .2em; }
+  .panel { background: linear-gradient(#34210f, var(--panel)); border: 2px solid var(--borde); border-radius: 14px; padding: 24px;
+           box-shadow: 0 10px 40px #000a, inset 0 1px 0 #ffffff22; }
+  .pestanas { display: flex; gap: 6px; margin-bottom: 18px; }
+  .pestanas button { flex: 1; background: transparent; border: 0; border-bottom: 3px solid transparent; color: var(--crema); opacity: .6;
+                     font: 600 15px Cinzel, serif; padding: 8px; cursor: pointer; }
+  .pestanas button.activa { opacity: 1; border-color: var(--oro); color: var(--oro); }
+  label { display: block; font-size: 14px; margin: 12px 0 4px; opacity: .85; }
+  input { width: 100%; padding: 11px 12px; border-radius: 8px; border: 1px solid var(--borde); background: #150c06; color: var(--crema); font: inherit; }
+  input:focus { outline: 2px solid var(--oro); outline-offset: 1px; }
+  .boton { width: 100%; margin-top: 20px; padding: 12px; border: 0; border-radius: 10px; cursor: pointer; font: 700 17px Cinzel, serif;
+           color: #2a1606; background: linear-gradient(#ffd977, #d99a2b); box-shadow: 0 3px 0 #8a5a14, 0 6px 14px #0008; }
+  .boton:active { transform: translateY(2px); box-shadow: 0 1px 0 #8a5a14; }
+  .boton[disabled] { filter: grayscale(.7); cursor: wait; }
+  .secundario { background: linear-gradient(#6d5643, #4a3626); color: var(--crema); box-shadow: 0 3px 0 #2a1d12; }
+  .mensaje { min-height: 24px; margin-top: 14px; font-size: 15px; text-align: center; }
+  .error { color: var(--rojo); } .bien { color: var(--verde); }
+  .partida { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; margin-top: 8px; border-radius: 8px;
+             background: #0006; border: 1px solid #ffffff14; }
+  .partida b { color: var(--oro); font-family: Cinzel, serif; }
+  .pie { text-align: center; font-size: 13px; opacity: .6; margin-top: 18px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sombras de un Imperio</h1>
+  <h2>Dominios de Asterra · Beta</h2>
+
+  <section class="panel" id="acceso">
+    <div class="pestanas" role="tablist">
+      <button id="tabEntrar" class="activa" role="tab">Entrar</button>
+      <button id="tabRegistro" role="tab">Crear cuenta</button>
+    </div>
+    <form id="formulario" autocomplete="on">
+      <label for="usuario" id="etiquetaUsuario">Usuario o correo</label>
+      <input id="usuario" name="usuario" required autocomplete="username" maxlength="190">
+      <div id="campoCorreo" hidden>
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" maxlength="190">
+      </div>
+      <label for="clave">Contraseña</label>
+      <input id="clave" name="clave" type="password" required autocomplete="current-password" minlength="6" maxlength="128">
+      <div id="campoClave2" hidden>
+        <label for="clave2">Repite la contraseña</label>
+        <input id="clave2" type="password" autocomplete="new-password" maxlength="128">
+      </div>
+      <button class="boton" id="enviar" type="submit">Entrar</button>
+      <div class="mensaje" id="mensaje" role="status"></div>
+    </form>
+  </section>
+
+  <section class="panel" id="cuenta" hidden>
+    <p style="margin-top:0">Hola, <b id="nombre" style="color:var(--oro)"></b>. Tu cuenta está lista: entra en el juego con este usuario y tu progreso se guardará en la nube.</p>
+    <div id="lista"></div>
+    <button class="boton secundario" id="salir">Cerrar sesión</button>
+  </section>
+
+  <p class="pie">Las cinco civilizaciones están abiertas: puedes fundar una partida de cada una.</p>
+</main>
+<script>
+const NOMBRES = { imperio: "Imperio de Varenna", avalorn: "Avalorn", nordmark: "Nordmark", zahar: "Zahar", nekhar: "Nekhar" };
+const $ = (id) => document.getElementById(id);
+let modo = "entrar";
+
+function mensaje(texto, clase) { const m = $("mensaje"); m.textContent = texto || ""; m.className = "mensaje " + (clase || ""); }
+
+function cambiar(nuevo) {
+  modo = nuevo;
+  const reg = modo === "registro";
+  $("tabEntrar").classList.toggle("activa", !reg);
+  $("tabRegistro").classList.toggle("activa", reg);
+  $("campoCorreo").hidden = $("campoClave2").hidden = !reg;
+  $("correo").required = reg;
+  $("etiquetaUsuario").textContent = reg ? "Nombre de usuario" : "Usuario o correo";
+  $("clave").autocomplete = reg ? "new-password" : "current-password";
+  $("enviar").textContent = reg ? "Crear cuenta" : "Entrar";
+  mensaje("");
+}
+$("tabEntrar").onclick = () => cambiar("entrar");
+$("tabRegistro").onclick = () => cambiar("registro");
+
+async function api(ruta, opciones = {}) {
+  const token = localStorage.getItem("soe_token");
+  const r = await fetch("/api/" + ruta, {
+    ...opciones,
+    headers: { "Content-Type": "application/json", ...(token ? { Authorization: "Bearer " + token } : {}) },
+  });
+  const datos = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(datos.error || "No se pudo conectar con el servidor."), { estado: r.status });
+  return datos;
+}
+
+$("formulario").onsubmit = async (e) => {
+  e.preventDefault();
+  const usuario = $("usuario").value.trim(), clave = $("clave").value;
+  if (modo === "registro" && clave !== $("clave2").value) return mensaje("Las contraseñas no coinciden.", "error");
+  $("enviar").disabled = true; mensaje("Un momento…");
+  try {
+    const cuerpo = modo === "registro" ? { usuario, correo: $("correo").value.trim(), clave } : { usuario, clave };
+    const r = await api(modo === "registro" ? "registro" : "entrar", { method: "POST", body: JSON.stringify(cuerpo) });
+    localStorage.setItem("soe_token", r.token);
+    await mostrarCuenta();
+  } catch (err) { mensaje(err.message, "error"); }
+  finally { $("enviar").disabled = false; }
+};
+
+$("salir").onclick = () => { localStorage.removeItem("soe_token"); $("cuenta").hidden = true; $("acceso").hidden = false; cambiar("entrar"); };
+
+async function mostrarCuenta() {
+  const { usuario } = await api("yo");
+  const { partidas } = await api("partidas");
+  $("nombre").textContent = usuario.usuario;
+  const lista = $("lista"); lista.innerHTML = "";
+  if (!partidas.length) lista.innerHTML = '<p style="opacity:.7">Aún no has fundado ningún dominio.</p>';
+  for (const p of partidas) {
+    const d = document.createElement("div"); d.className = "partida";
+    const izq = document.createElement("div");
+    const b = document.createElement("b"); b.textContent = NOMBRES[p.civ] || p.civ;
+    const s = document.createElement("div"); s.style.cssText = "font-size:14px;opacity:.75";
+    s.textContent = (p.resumen?.nombre || "") + " · centro nv " + (p.resumen?.nivelCiudad || 1) + (p.resumen?.nivelPuerto ? " · puerto nv " + p.resumen.nivelPuerto : "");
+    izq.append(b, s);
+    const der = document.createElement("div"); der.style.cssText = "font-size:13px;opacity:.7;text-align:right";
+    der.textContent = "🏆 " + (p.resumen?.gloria || 0) + "\n" + new Date(p.actualizada).toLocaleDateString("es");
+    d.append(izq, der); lista.append(d);
+  }
+  $("acceso").hidden = true; $("cuenta").hidden = false;
+}
+
+if (localStorage.getItem("soe_token")) mostrarCuenta().catch(() => localStorage.removeItem("soe_token"));
+</script>
+</body>
+</html>

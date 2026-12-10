@@ -1,0 +1,203 @@
+{
+  "cronicas": [
+    {
+      "civ": "imperio",
+      "resumen": "La potencia que no necesita nombre: mármol blanco, legiones de negro y oro, y un Senado que conspira.",
+      "secciones": [
+        {
+          "id": "historia", "titulo": "Historia", "icono": "pergamino",
+          "texto": "En el centro de Asterra está simplemente el Imperio, tan dominante que no necesita otro nombre. Su capital es Varenna, la Ciudad del Sol, en la provincia de Seravia, y veintidós provincias lo integran; algunas fueron reinos y conservan su identidad (Azrakar, Sahrel, Kushar).\n\nGobierna la Casa Valen, del sol dorado y el lema «Del orden nace la eternidad». El emperador Leon Valen, cansado y enfermo, deja testamento: Tristan hereda y Alessia Renzo será princeps del Senado.\n\nHace cuatrocientos años Meleón de Thaleia derrotó a Zahar en Kerasos. Hace doscientos, el legado Varno perdió tres legiones en Tarnwald. En el año 0 el Imperio desembarcó en Avalorn; ocho años después cayó Caerwyn. En el verano del Libro 1, Marcus Draven vence a Zahar en Haldrith y muere el rey Cyrus.",
+          "fichas": [
+            { "id": "senado", "nombre": "El Senado", "subtitulo": "La Curia", "texto": "Reúne a las grandes casas senatoriales y a los magistrados. Lo preside el princeps del Senado; desde el funeral de Leon, Alessia Renzo, elegida por dos votos. Su insignia es la vara de marfil." },
+            { "id": "pretorianos", "nombre": "Guardia Pretoriana", "subtitulo": "Coraza negra", "texto": "Guardia exclusiva del emperador. No es una legión. Anton Rell sirvió en ella antes de retirarse." },
+            { "id": "coliseo", "nombre": "El Coliseo", "subtitulo": "Anfiteatro Máximo", "texto": "«El Coliseo, para el pueblo llano.» Junto a él están los ludus, las escuelas de gladiadores que Varenna sostiene; Tristan Valen los gestiona y los ha convertido en un espectáculo de sangre." }
+          ]
+        },
+        {
+          "id": "casas", "titulo": "Grandes casas", "icono": "corona",
+          "texto": "Las casas son redes de poder: tierras, legiones, Senado, comercio, culto o información.",
+          "fichas": [
+            { "id": "valen", "nombre": "Casa Valen", "subtitulo": "Dinastía reinante · Sol dorado", "texto": "Leon, Tristan, Selene y Sophia, que narra la saga. Lema: «Del orden nace la eternidad»." },
+            { "id": "varek", "nombre": "Casa Varek", "subtitulo": "Gran casa militar", "texto": "Generales y aspirantes a la púrpura. Conquistó Avalorn. Adrian, Julia y Damon." },
+            { "id": "corven", "nombre": "Casa Corven", "subtitulo": "Política y senatorial", "texto": "Maniobra en la sombra. Lucien manda el Fénix; Victor alza el Imperio Occidental desde Aldrys." },
+            { "id": "renzo", "nombre": "Casa Renzo", "subtitulo": "Archivos e inteligencia", "texto": "Antigua y discreta: juristas, genealogías, informantes. Su poder viene de lo que sabe. Alessia manda su cohorte; la sirven Anton, Elena, Pedro e Ivo." },
+            { "id": "draven", "nombre": "Casa Draven", "subtitulo": "Tradición militar", "texto": "Legionarios de siempre, contrapeso de Varek. Marcus vence en Haldrith; Gideon está en el consilium." },
+            { "id": "solari", "nombre": "Casa Solari", "subtitulo": "Casa sacerdotal", "texto": "El culto oficial y su administración. Teodoro, asistente del emperador, y Ambrosio, pontífice del templo de Nymera." },
+            { "id": "aster", "nombre": "Casa Aster", "subtitulo": "Culta y filosófica · Lykaris", "texto": "Leandros Aster manda la Legión del Titán." },
+            { "id": "marcell", "nombre": "Casa Marcell", "subtitulo": "Almirantes", "texto": "La flota, dividida en clases con nombre de dios. Lauren Marcell es almirante de la Clase de Tharos." },
+            { "id": "otras", "nombre": "Brandi, Veris y Orsini", "subtitulo": "Aún sin aparecer", "texto": "Brandi: terratenientes y gobernadores. Veris: comerciantes y armadores del Mar Interior. Orsini: caballería pesada de las fronteras occidentales." }
+          ]
+        },
+        {
+          "id": "legiones", "titulo": "Legiones", "icono": "casco",
+          "texto": "Todas visten negro con dorado y la insignia propia de cada una. Son identidades políticas y, a veces, el apoyo que sostiene o derriba a un emperador.",
+          "fichas": [
+            { "id": "imperial", "nombre": "Legión Imperial", "subtitulo": "Marcus Draven · 18.000", "texto": "La más importante del Imperio; tropa de élite que vence en Haldrith." },
+            { "id": "titan", "nombre": "Legión del Titán", "subtitulo": "Leandros Aster · 16.000", "texto": "Desembarca en Kyrenne y desfila la primera en Varenna." },
+            { "id": "dragon", "nombre": "Legión del Dragón", "subtitulo": "Adrian Varek · 8.000", "texto": "Estandarte negro y dorado con el dragón bordado en verde. En el Libro 2, Karghal y Ashur-Kar." },
+            { "id": "fenix", "nombre": "Legión del Fénix", "subtitulo": "Lucien Corven", "texto": "El ave dorada. Emboscada en Tarnwald por los wulfen y aniquilada por Nordmark." },
+            { "id": "leon", "nombre": "Leones y Halcones", "subtitulo": "15.000 y 12.000", "texto": "La Legión del León embarca en Kyrenne; la del Halcón, caballería ligera, llega por tierra a Haldrith." }
+          ]
+        },
+        {
+          "id": "lugares", "titulo": "Varenna y sus lugares", "icono": "castillo",
+          "texto": "Una ciudad de mármol blanco y tejados rojos que sube en terrazas hacia las colinas, coronada por cúpulas y columnatas. Sus puertos de acceso son Ostenza, con su larga calzada, y Kyrenne, junto a Haldrith.",
+          "fichas": [
+            { "id": "palacio", "nombre": "Palacio imperial", "subtitulo": "Sobre la colina", "texto": "Desde sus terrazas, Leon miraba el Mar Interior «como si viera en el agua algo que el resto no veía»." },
+            { "id": "foro", "nombre": "El Foro y la Curia", "subtitulo": "Corazón político", "texto": "En la Curia se sienta el Senado, banco tras banco, sobre suelo de mármol." },
+            { "id": "via", "nombre": "La Vía Imperial", "subtitulo": "Puertas del Norte y del Sur", "texto": "Por ella entran las marchas de la victoria, con estandartes y prisioneros delante de las legiones." },
+            { "id": "nymera", "nombre": "Templo de Nymera", "subtitulo": "Pontífice Ambrosio Solari", "texto": "Pequeño y antiguo, de piedra blanca y sin techo en la nave: el cielo hace de cúpula. La diosa, de rostro velado, tiende las manos hacia arriba." },
+            { "id": "provincias", "nombre": "Provincias", "subtitulo": "Veintidós", "texto": "Seravia, Ravenza, Eldrann, Korvessa, Erymath… Algunas fueron reinos independientes." }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "avalorn",
+      "resumen": "Isla de lluvia y niebla, de clanes, druidas y arqueros largos, que resistió cien años al Imperio.",
+      "secciones": [
+        {
+          "id": "historia", "titulo": "Historia", "icono": "pergamino",
+          "texto": "Avalorn es un reino insular, lluvioso y de niebla: bosques, páramos, acantilados, clanes, druidas y antiguas tradiciones. Su capital es Caerwyn. Es la tierra natal de Aria y Nyssa.\n\nLa reina Maeve, de la Casa Caerwyn, cayó defendiendo la isla hace un siglo, y durante cien años el Imperio no volvió a pisarla. En el año 0 desembarcó y levantó Blackcliff, un castellum de piedra negra sobre los Acantilados Blancos. Adrian Varek conquistó el sur y el este en ocho años y Caerwyn cayó tras un asedio; después la gobierna el civil Denan Ashwell.\n\nOcho años más tarde, Lucien Corven dirige la campaña para cruzar el Talwyn y someter a los últimos clanes libres. Adrian cruza por fin el río en el verano del Libro 1.",
+          "fichas": [
+            { "id": "maeve", "nombre": "La reina Maeve", "subtitulo": "Casa Caerwyn", "texto": "Cayó defendiendo Avalorn hace un siglo. Antepasada de Aria y Nyssa; en los archivos de Varenna hay un retrato suyo del natural." },
+            { "id": "circulo", "nombre": "El Círculo de los Nueve", "subtitulo": "Los antiguos dioses", "texto": "Los druidas custodian el culto a los antiguos dioses de la isla, a los que Moira reza en voz baja." },
+            { "id": "economia", "nombre": "Lana, hierro y madera", "subtitulo": "Economía", "texto": "Lana, hierro, madera y pesca. Su ejército: Guardia Real, lanceros, arqueros largos y milicias de clanes." }
+          ]
+        },
+        {
+          "id": "clanes", "titulo": "Clanes", "icono": "escudo",
+          "texto": "El consejo de clanes se convoca en Caerwyn. Unos siguen en armas al otro lado del Talwyn; otros sirven ya a Varenna.",
+          "fichas": [
+            { "id": "redoak", "nombre": "Redoak", "subtitulo": "El clan de Aren", "texto": "Su jefe Gareth murió; ahora lo es Corwin. Sigue en armas y parte de sus jinetes sirve en Aldrys." },
+            { "id": "briar", "nombre": "Briar", "subtitulo": "Osric Thorne", "texto": "Su jefe es espía de Adrian: Briar traiciona a Avalorn al servicio de Varenna. Alrik fue explorador de Briar." },
+            { "id": "doran", "nombre": "Doran", "subtitulo": "Jefe Fergus", "texto": "Guardan los pasos de montaña." },
+            { "id": "garrow", "nombre": "Garrow", "subtitulo": "Primer objetivo", "texto": "«Marchamos sobre el clan Garrow al amanecer», ordena Adrian al empezar la conquista." },
+            { "id": "wynn", "nombre": "Wynn", "subtitulo": "Clan del Libro 1", "texto": "Uno de los clanes que aparecen en el manuscrito." },
+            { "id": "otros", "nombre": "Los demás clanes", "subtitulo": "Dieciocho en total", "texto": "Blackthorn, Ashcroft, Fenwick, Ravenscar, Graywolf, Stormhart, Highmoor, Thornvale, Oakshield, Riverwatch, Whitehart, Crowmoor e Ironstag." }
+          ]
+        },
+        {
+          "id": "lugares", "titulo": "Lugares", "icono": "castillo",
+          "texto": "Una isla, nunca una península: el Talwyn, el río más caudaloso, es la última barrera de los clanes libres.",
+          "fichas": [
+            { "id": "caerwyn", "nombre": "Caerwyn", "subtitulo": "La capital", "texto": "Murallas viejas de piedra gris y las torres del antiguo palacio de los reyes. Resistió cien años; hoy es la residencia del gobernador imperial." },
+            { "id": "dunmere", "nombre": "Dunmere", "subtitulo": "Tierras Altas", "texto": "Hogar de Rowan y Moira, donde crecieron Aria, Nyssa y Aren." },
+            { "id": "blackcliff", "nombre": "Blackcliff", "subtitulo": "Acantilados Blancos", "texto": "La fortaleza imperial de piedra negra, la primera que levantó el Imperio en la isla." },
+            { "id": "ardan", "nombre": "Bosque de Ardan", "subtitulo": "Bosque", "texto": "Junto a la Costa del Cuervo y las Llanuras de Tern." }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "nordmark",
+      "resumen": "La Germania de Asterra: clanes del bosque y linajes de los fiordos que tumbaron legiones en Tarnwald.",
+      "secciones": [
+        {
+          "id": "historia", "titulo": "Historia", "icono": "pergamino",
+          "texto": "Nordmark es la gran confederación de pueblos y clanes más allá de la frontera norte del Imperio, al norte de Korvessa y de Eldrann. La sede del Consejo de los Clanes es la ciudad de los Kjellar, una gran aldea de casas largas de troncos a cinco días a pie de Tarnwald.\n\nEirik y Freya, mellizos, cogobiernan el clan Kjellar; de niños estudiaron en Varenna con Alessia como tutora. Leon firmó con Eirik un tratado hace menos de tres años y, al morir, le dejó un pacto de paz, alianza y comercio.\n\nTarnwald pesa en la memoria del Imperio: hace dos siglos el legado Varno perdió allí tres legiones. En el Libro 1 los wulfen emboscan a Lucien en la frontera y Nordmark, con sus trolls, aniquila a la Legión del Fénix en un bosque preparado de antemano.",
+          "fichas": [
+            { "id": "germanos", "nombre": "Los germanos", "subtitulo": "Tierras de Helkar", "texto": "Bosques, ríos, marismas y colinas. Clanes con jefe elegido por la Asamblea de Robles: un jefe que falla puede ser depuesto.", "propuesta": true },
+            { "id": "nordicos", "nombre": "Los nórdicos", "subtitulo": "Tierras de Nordvyr", "texto": "Costas y fiordos: marinos, escaldos y saqueadores. Jarls hereditarios; «la palabra de un jarl vale lo que su barco».", "propuesta": true },
+            { "id": "concilio", "nombre": "Concilio de las Dos Orillas", "subtitulo": "Tiempos de guerra", "texto": "Reúne a germanos y nórdicos y elige un caudillo para una campaña. Harald Skall intenta volverlo permanente.", "propuesta": true }
+          ]
+        },
+        {
+          "id": "clanes", "titulo": "Clanes", "icono": "escudo",
+          "texto": "Cada clan tiene su emblema y su oficio. Kjellar y la ciudad de los Kjellar son del manuscrito; la división en dos pueblos y la mayoría de los clanes son ampliaciones de la Biblia v5.0, pendientes de confirmar.",
+          "fichas": [
+            { "id": "kjellar", "nombre": "Kjellar", "subtitulo": "Quilla de barco", "texto": "El clan de Eirik y Freya, gobernante de la confederación Stormulf. Jinetes, cazadores y comerciantes de ámbar; sus antepasados llegaron por mar." },
+            { "id": "skall", "nombre": "Skall", "subtitulo": "Cuerno de guerra", "texto": "Guerreros y conquistadores de las costas del norte. El clan de Harald Skall.", "propuesta": true },
+            { "id": "wulfen", "nombre": "Wulfen", "subtitulo": "Garra de lobo", "texto": "Guerreros-lobo que combaten en manada en Tarnwald. Emboscan a Lucien; Hermund fue de este pueblo." },
+            { "id": "eisenwald", "nombre": "Eisenwald", "subtitulo": "Yelmo de hierro negro", "texto": "Minas, forjas y armaduras: proveen de armas a varios clanes.", "propuesta": true },
+            { "id": "hrodvik", "nombre": "Hrodvik", "subtitulo": "Ancla", "texto": "Marineros y astilleros de Ravenfjord: los mejores drakkar de Nordvyr.", "propuesta": true },
+            { "id": "thorgard", "nombre": "Thorgard", "subtitulo": "Martillo de piedra", "texto": "Mineros y herreros de Jotunfell. Tratan con gigantes y pagan tributo a Einar.", "propuesta": true },
+            { "id": "alfmark", "nombre": "Alfmark", "subtitulo": "Ciervo blanco", "texto": "Cazadores, rastreadores y druidas que custodian los claros sagrados.", "propuesta": true },
+            { "id": "sundvik", "nombre": "Sundvik", "subtitulo": "Lobo y tormenta", "texto": "Piratas y saqueadores de las Islas Hrafn, enemigos de Hrodvik.", "propuesta": true }
+          ]
+        },
+        {
+          "id": "lugares", "titulo": "Lugares", "icono": "castillo",
+          "texto": "Más allá de la frontera: el bosque de Tarnwald, las llanuras de Helgard y los fiordos de Varnholm.",
+          "fichas": [
+            { "id": "kjellarcity", "nombre": "Ciudad de los Kjellar", "subtitulo": "Sede del Consejo", "texto": "Gran aldea de casas largas de troncos y empalizada, a cinco días a pie de Tarnwald." },
+            { "id": "tarnwald", "nombre": "Tarnwald", "subtitulo": "La frontera", "texto": "El bosque donde Varno perdió tres legiones y donde cayó la Legión del Fénix." },
+            { "id": "jotunfell", "nombre": "Jotunfell", "subtitulo": "Montañas de los gigantes", "texto": "Al norte reina Hrolvar, rey de los gigantes de hielo, con su corona de cristal helado.", "propuesta": true }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "zahar",
+      "resumen": "El gran imperio de Oriente: corte, magia, caballería y quinientos mil hombres contra el Imperio.",
+      "secciones": [
+        {
+          "id": "historia", "titulo": "Historia", "icono": "pergamino",
+          "texto": "Zahar es el gran imperio oriental rival del Imperio. Su capital es Shadraz y está antes de las grandes montañas que separan el mundo occidental de Xianlu. Cultura de corte, guerra, magia, caballería y ambición universal.\n\nHace generaciones Vashtan cruzó el mar para tomar Lykaris, y Meleón de Thaleia lo derrotó en la llanura de Kerasos. Nekhar estuvo dos siglos bajo Zahar.\n\nEl rey Cyrus depuso a la dinastía anterior, eliminó a todo rival y se lanzó contra Erymath con unos 500.000 hombres. Murió en el campo de Haldrith a manos de Aria. Su hijo Kian hereda la reclamación, pero en el Libro 2 apenas gobierna su corte y pierde Karghal.",
+          "fichas": [
+            { "id": "inmortales", "nombre": "Los Inmortales", "subtitulo": "La élite", "texto": "La guardia de élite del rey de reyes." },
+            { "id": "haldrith", "nombre": "Haldrith", "subtitulo": "La gran derrota", "texto": "Cyrus marchó por las colinas de Taruk para asediarla. Allí venció Marcus Draven." }
+          ]
+        },
+        {
+          "id": "casas", "titulo": "La corte y sus generales", "icono": "corona",
+          "texto": "Una dinastía nueva, nacida de deponer a la anterior, rodeada de generales y consejeros.",
+          "fichas": [
+            { "id": "dinastia", "nombre": "La dinastía de Cyrus", "subtitulo": "Casa real", "texto": "Cyrus (muerto en Haldrith) y su hijo Kian, que prepara su coronación. La princesa Roya está prevista." },
+            { "id": "parsa", "nombre": "Parsa", "subtitulo": "Consejero", "texto": "Recuerda a la corte que Nekhar estuvo dos siglos bajo Zahar." },
+            { "id": "darius", "nombre": "Darius", "subtitulo": "General de Cyrus", "texto": "El general del rey en la guerra contra el Imperio." },
+            { "id": "farid", "nombre": "Farid", "subtitulo": "Jefe de la caballería", "texto": "Manda los jinetes de Zahar." },
+            { "id": "bahman", "nombre": "Bahman", "subtitulo": "Infantería pesada", "texto": "Catafractos y la infantería pesada del ala izquierda." },
+            { "id": "mehran", "nombre": "Mehran y Mina", "subtitulo": "Corte y espías", "texto": "Mehran sirve en la corte; Mina, espía, está prevista para libros futuros." }
+          ]
+        },
+        {
+          "id": "lugares", "titulo": "Lugares", "icono": "castillo",
+          "texto": "La gran franja oriental que une el mundo imperial con el lejano oriente.",
+          "fichas": [
+            { "id": "shadraz", "nombre": "Shadraz", "subtitulo": "La capital", "texto": "De donde salió Cyrus con su ejército, cruzando las llanuras del este." },
+            { "id": "karghal", "nombre": "Karghal", "subtitulo": "Montañas", "texto": "En el Libro 2, Adrian se hace dueño de Karghal con 214.000 hombres." },
+            { "id": "erymath", "nombre": "Erymath", "subtitulo": "La frontera", "texto": "La provincia imperial contra la que se lanzó Cyrus." }
+          ]
+        }
+      ]
+    },
+    {
+      "civ": "nekhar",
+      "resumen": "La tierra del gran río Hapet: templos, pirámides, necrópolis y el saber perdido de Asterra.",
+      "secciones": [
+        {
+          "id": "historia", "titulo": "Historia", "icono": "pergamino",
+          "texto": "Nekhar es la tierra del gran río, de templos, pirámides, necrópolis y magia antigua. Su capital es Saphiris. Conserva conocimientos sobre criaturas y fuerzas anteriores a las grandes civilizaciones humanas: será una de las grandes fuentes de saber perdido de Asterra y un punto decisivo para Aria y Nyssa.\n\nEl gran río se llama Hapet. A sus orillas la Casa Renzo tiene una villa y un templo, refugio de Alessia y las hermanas al final del capítulo 6 del Libro 2. Estuvo dos siglos bajo Zahar.\n\nAl sur está Kushar, el reino inspirado en Aksum (capital Axara), de tradición guerrera y gladiatoria: de allí viene Ezana.",
+          "fichas": [
+            { "id": "kushar", "nombre": "Kushar", "subtitulo": "Axara", "texto": "Reino del sur oriental, guerrero y gladiatorio. Tierra de Ezana." },
+            { "id": "sahkhet", "nombre": "Sah'Khet", "subtitulo": "Ankhesh", "texto": "Reino no humano vecino, ligado a los muertos y a los anubitas. De allí es Sahir." }
+          ]
+        },
+        {
+          "id": "casas", "titulo": "Casas y templos", "icono": "corona",
+          "texto": "Casas nobles y templos se reparten el poder a orillas del Hapet.",
+          "fichas": [
+            { "id": "kareth", "nombre": "Casa Kareth", "subtitulo": "Nobleza de Saphiris", "texto": "Casa culta y política. Samira y Rami Kareth." },
+            { "id": "sar", "nombre": "Casa Sar", "subtitulo": "Sacerdotes", "texto": "Familia poderosa de sacerdotes. Nadia Sar es la alta sacerdotisa." },
+            { "id": "dast", "nombre": "Casa Dast", "subtitulo": "Guardia del río", "texto": "Casa militar del río. Karem Dast." },
+            { "id": "namar", "nombre": "Casa Namar", "subtitulo": "Señores del desierto", "texto": "Controlan una puerta a regiones antiguas. Hamdi Namar." },
+            { "id": "kesh", "nombre": "Casa Kesh", "subtitulo": "Mercaderes", "texto": "Caravanas con Zahar y Sahrel. Zainab Kesh." },
+            { "id": "khevar", "nombre": "Templo de Khevar", "subtitulo": "Los muertos", "texto": "Templo principal de los muertos, en la necrópolis de Saphiris. Rahim." },
+            { "id": "sol", "nombre": "Templos del Sol y de la Luna", "subtitulo": "Horakh y Khonera", "texto": "El del Sol, pragmático en política (Meren); el de la Luna, de ritos nocturnos (Tala).", "propuesta": true }
+          ]
+        },
+        {
+          "id": "lugares", "titulo": "Regiones", "icono": "castillo",
+          "texto": "Del delta del Mar Interior al alto río de las canteras.",
+          "fichas": [
+            { "id": "saphiris", "nombre": "Saphiris", "subtitulo": "La capital", "texto": "Ciudad de templos y mercados junto al río." },
+            { "id": "menkhet", "nombre": "Menkhet", "subtitulo": "El delta", "texto": "Puertos del Mar Interior; comercio con Korvessa y Ormenos.", "propuesta": true },
+            { "id": "tahenu", "nombre": "Tahenu", "subtitulo": "Marca occidental", "texto": "Frontera con el desierto de Nahara: oasis y fortalezas.", "propuesta": true },
+            { "id": "wadjesh", "nombre": "Wadjesh", "subtitulo": "Alto río", "texto": "Canteras y templos del sur.", "propuesta": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+.vs/
+.vscode/
+.idea/
+*.apk
+*.unitypackage
+*.slnx
+# trabajo de modelado (renders, respaldos, .blend intermedios: varios GB) — no va al repositorio
+/[Mm]odelado/
+*.blend1
+*.log
+# el servidor: dependencias y secretos
+/Servidor/node_modules/
+/Servidor/.env
+/Servidor/.vercel/
+.env
+__pycache__/
